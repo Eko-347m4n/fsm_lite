@@ -1,0 +1,30 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2025-12-14 08:31:31.179947",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\n \"columns\": [],\n \"filters\": []\n}",
+ "letter_head": null,
+ "modified": "2025-12-14 08:35:15.701473",
+ "modified_by": "Administrator",
+ "module": "FSM Lite",
+ "name": "Branch Workload",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "\nSELECT\n    branch as \"Branch:Link/FSM Branch:200\",\n    COUNT(name) as \"Total Tasks:Int:120\",\n    SUM(CASE WHEN status='Completed' THEN 1 ELSE 0 END) as \"Completed:Int:120\",\n    CONCAT(ROUND(SUM(CASE WHEN status='Completed' THEN 1 ELSE 0 END) / COUNT(name) * 100, 0), '%%') as \"Success Rate:Data:100\"\nFROM\n    `tabFSM Task`\nGROUP BY\n    branch\n",
+ "ref_doctype": "FSM Task",
+ "report_name": "Branch Workload",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

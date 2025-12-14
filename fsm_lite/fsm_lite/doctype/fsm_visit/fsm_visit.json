@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-12-14 08:23:19.795259",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "fsm_task",
+  "visit_date",
+  "result_summary",
+  "proof_photo"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "VST-.#####"
+  },
+  {
+   "fieldname": "fsm_task",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "FSM Task",
+   "options": "FSM Task",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "visit_date",
+   "fieldtype": "Datetime",
+   "label": "Visit Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "result_summary",
+   "fieldtype": "Small Text",
+   "label": "Result Summary",
+   "reqd": 1
+  },
+  {
+   "fieldname": "proof_photo",
+   "fieldtype": "Attach Image",
+   "label": "Proof of Work (Photo)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-14 08:23:19.795259",
+ "modified_by": "Administrator",
+ "module": "FSM Lite",
+ "name": "FSM Visit",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
